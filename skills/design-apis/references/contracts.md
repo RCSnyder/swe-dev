@@ -1,0 +1,47 @@
+# Semantics and interface families
+
+Detail for [design-apis](../SKILL.md). Read when defining operations, choosing a protocol, or working on native ABI/FFI, data, CLI, event, HTTP, or RPC interfaces.
+
+## First principles
+
+Parnas: encapsulate change-prone representation/algorithm decisions; expose consequential guarantees. ADTs: define meaning through operations and laws (e.g. push then pop returns pushed item and restores abstract stack). Hoare triples {P} op {Q}, invariants and frame conditions (what does not change). Behavioral substitution: do not strengthen required preconditions or weaken promised postconditions for substitute implementations; preserve invariants and history properties. Parametricity and representation independence: avoid promising properties of abstract types that clients cannot rely on. Algebraic composition: document identity, associativity, commutativity and idempotence only where they hold. Typestate/session types: express legal call sequences; enforce server-side too. Separation logic/ownership: aliases, lifetime, memory and resource release. Linearizability is a specific concurrent-object guarantee, not a synonym for thread safety. Distinguish atomicity, isolation, ordering and durability; choose what consumers need. Use formal models (e.g. TLA+, Alloy, state-machine/property tests) where concurrent or security invariants are expensive to reason about; proof scope and model-to-code correspondence matter.
+
+### Contract checklist
+
+Input type, units, range, precision, timezone, Unicode/normalization, null vs absent vs empty vs unknown, default and whether default is stable; identifiers opaque vs user-readable, scope, uniqueness and reuse; output type, state, provenance, freshness, pagination, missing data; pre/post/invariants/side effects; auth; idempotence and repeat semantics; atomic boundary; cancellation, timeout and uncertain outcome; failure taxonomy with recovery; consistency/ordering; resource constraints; version/ownership; examples and executable tests. Model explicit states for long-running or asynchronous tasks. Do not conflate validation of shape with validation of authorization or semantics. For money use explicit currency and documented precision/rounding. Time: distinguish duration, instant, local time/calendar, timezone and clock source. For sensitive IDs avoid leaking existence across tenants; do not rely on opacity for auth.
+
+## Choose by constraints
+
+| Family | Good fit | Risks to surface |
+|---|---|---|
+| In-process/library | Same deployment/trust, low overhead, strong types | Exceptions, mutation, ownership, thread safety, source evolution |
+| ABI/FFI | Independent binaries/languages, native plugin | Layout, calling convention, allocator, unwind, lifetime, symbols |
+| HTTP resource interface | Broad interoperable access, standard intermediaries | Correct HTTP semantics, auth/cache, partial failure, contract evolution |
+| RPC/gRPC | Typed service calls, controlled consumers, streaming | Distribution is visible; deadlines, version/skew, proxy support |
+| GraphQL | Client-selected graph, diverse read views | Field auth, query cost/depth, N+1, partial errors and nullability |
+| Events/webhooks | Decoupled asynchronous consumers | Duplicate/reorder/replay, eventual consistency, poison events, schema evolution |
+| Files/batch/data | Large throughput, independent processing | Manifest, schema/data provenance, partitions, atomic publication, replay |
+| CLI | Humans and shell automation | stdout/stderr, stable machine output, exit codes, quoting, noninteractive use |
+| Agent tool/MCP | Goal-driven selection and orchestration | Ambiguous intents, policy, untrusted content, bounded context, cost and effects |
+
+Choose a hybrid only when each boundary earns its cost. Keep transport-independent domain invariants in a shared layer where appropriate; transport-specific semantics still matter.
+
+## Native APIs, ABI and FFI
+
+API is source-level behavior; ABI is binary interoperability; ISA is machine instruction semantics; FFI bridges language/runtime boundaries. Verify target architecture, OS, compiler, standard library, calling convention, feature flags, symbol visibility, object format, alignment, data model and version policy. Source compatibility is not binary compatibility. Do not promise C++ or Rust native ABI across unsupported compiler versions. A C ABI can be stable only within explicit platform/toolchain/layout guarantees. Use opaque handles, explicit length/ownership and matching allocation/free functions; use fixed-width integer types where suitable, avoid assuming `long` size or enum layout; use size/version-tagged structs with clear initialization/extension policy if necessary. Test old consumers linked against new libraries and vice versa if promised. Vtable changes, symbol mangling, struct layout, inline templates and calling convention changes can break ABI. Do not let panics/exceptions cross a boundary without an explicitly supported unwind convention; translate to error results otherwise. Specify callback lifetime, reentrancy, thread affinity, cancellation, pointer validity/alignment, aliasing and buffer length. Avoid unloading a plugin while callbacks/handles remain. For dynamic plugin handshakes define supported ABI range and capabilities, reject incompatible versions safely; use capability negotiation rather than assuming version implies all features.
+
+Verification: inspect exported symbols (`nm`, `readelf` or platform equivalent), sizes/offsets on supported targets, ABI diff (libabigail or ecosystem equivalent), run precompiled fixture, sanitizer and fuzz tests for FFI. C ABI is not a serialized wire format: padding, endianness, pointer sizes differ. See [Itanium C++ ABI](https://itanium-cxx-abi.github.io/cxx-abi/abi.html), [System V AMD64 psABI](https://gitlab.com/x86-psABIs/x86-64-ABI), [GCC ABI](https://gcc.gnu.org/onlinedocs/libstdc++/manual/abi.html).
+
+## HTTP/REST
+
+Use RFC 9110 semantics: GET/HEAD safe (requested semantics read-only, incidental side effects may occur); safe methods, PUT and DELETE idempotent by intended effect, not identical response; POST/PATCH not inherently idempotent. Do not send bodies with GET absent explicitly supported interoperable behavior. Use status codes with real meaning; 202 means accepted, not successful completion. Prefer structured problem details (RFC 9457) with stable domain code, actionable message, correlation ID where useful; no secrets or stack traces. Distinguish conflict, invalid request, precondition failure, auth failure, rate limit, transient dependency and unknown outcome. Design resource identity, representations, links, cache controls, content negotiation, conditional requests (ETag/If-Match when suitable), bounded filtering/sorting and pagination. Cursor must be scoped to filters/tenant/order and specify expiry/stability; offset pagination can skip/duplicate under concurrent updates. Do not label every JSON/HTTP API REST; evaluate Fielding's architectural constraints if REST conformance matters. OpenAPI describes contract shape; validate actual runtime/codegen support and semantic behavior. As of research cutoff official OAS lists 3.2.1; do not mandate it over supported 3.1 or other pinned versions. [HTTP](https://www.rfc-editor.org/rfc/rfc9110.html), [Caching](https://www.rfc-editor.org/rfc/rfc9111.html), [Problem Details](https://www.rfc-editor.org/rfc/rfc9457.html), [OpenAPI](https://spec.openapis.org/oas/), [AIP](https://google.aip.dev/).
+
+## RPC, GraphQL, async and batch
+
+RPC: preserve explicit deadlines, cancellation meaning, status details, channel/auth, streaming flow control and message limits. For Protobuf never reuse retired field numbers; reserve names/numbers; assess presence/defaults, enum unknowns and JSON encoding separately; wire-compatible changes may break generated source or semantic assumptions. See [protobuf best practices](https://protobuf.dev/best-practices/dos-donts/), [gRPC deadlines](https://grpc.io/docs/guides/deadlines/).
+
+GraphQL: define schema nullability and error paths, per-field/object authorization, max query cost/depth, limits, persisted queries where useful, batching/caching and deprecation; test real client queries, not just schema diffs. [GraphQL spec](https://spec.graphql.org/).
+
+Events: distinguish facts from commands; event ID, type/version, subject, tenant, occurrence time, source, causation/correlation, payload schema and retention; define partition/order scope, delivery, deduplication and replay. For outbox/inbox patterns, prove the transaction boundaries and dedup state; no universal exactly-once claim. Webhooks: verify signature on exact raw payload, timestamp/replay window, secret rotation, delivery retry, dedup ID and consumer status. Guard against SSRF in endpoint registration. [AsyncAPI](https://www.asyncapi.com/docs/reference/specification/latest), [CloudEvents](https://cloudevents.io/). Workflows may use [Arazzo](https://spec.openapis.org/arazzo/) where supported.
+
+Batch: manifest with schema/version/checksum, provenance, partitions, ordering, completeness, retention, publish/commit marker, resumability, error report and backfill/idempotency. Explicit handling of partial records, out-of-order/late arrivals and atomic visibility. CLI: stable exit semantics, stdout for data and stderr for diagnostics, machine-readable format, `--help`, quoting and shell-injection defense, noninteractive mode, no hidden destructive defaults, dry-run when useful.

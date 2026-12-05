@@ -1,18 +1,18 @@
 {
   "name": "swe-dev",
+  "description": "Engineering judgment for AI coding agents.",
   "owner": {
     "name": "R. Cooper Snyder"
   },
   "metadata": {
-    "description": "Engineering judgment for AI coding agents.",
     "version": "1.5.0"
   },
   "plugins": [
     {
       "name": "swe-dev",
-      "description": "Engineering judgment for AI coding agents; reusable patterns that elevate human reasoning, design, and system quality.",
+      "description": "Engineering judgment for AI coding agents: composable skills for rigorous design, review, verification, and reasoning.",
       "version": "1.5.0",
-      "source": "."
+      "source": "./"
     }
   ]
 }

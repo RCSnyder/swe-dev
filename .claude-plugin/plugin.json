@@ -1,10 +1,13 @@
 {
   "name": "swe-dev",
-  "description": "Engineering judgment for AI coding agents; reusable patterns that elevate human reasoning, design, and system quality.",
+  "displayName": "SWE Dev",
   "version": "1.5.0",
+  "description": "Engineering judgment for AI coding agents: composable skills for rigorous design, review, verification, and reasoning.",
   "author": {
     "name": "R. Cooper Snyder"
   },
+  "homepage": "https://github.com/RCSnyder/swe-dev",
+  "repository": "https://github.com/RCSnyder/swe-dev",
   "license": "MIT",
-  "agents": "agents/"
+  "keywords": ["skills", "engineering", "code-review", "verification", "reasoning"]
 }

@@ -1,20 +1,45 @@
 # Contributing to swe-dev
 
-This repo is one plugin that must behave identically in Claude Code, Codex, VS Code, and Copilot CLI. To keep that true:
+This repo is one plugin that must behave the same in Claude Code, Codex, VS Code, and Copilot CLI. To keep that true:
 
-- **Ship every capability as an Agent Skill:** `skills/swe-dev-<name>/SKILL.md`. Do not add `agents/`, `commands/`, or client-namespaced folders. Not every client loads those, so their behavior would diverge.
-- **Frontmatter:** `name` equals the directory name (lowercase, hyphens, at most 64 chars). `description` (at most 1024 chars) says what the skill does and when to use it. Make each description distinct from the others, because overlapping descriptions make agents pick the wrong skill. Quote `argument-hint`.
-- **Long material** goes in `references/` next to the `SKILL.md`, linked by a relative path. Cross-skill links use `../swe-dev-<other>/SKILL.md`.
-- **Manifests:**
-  - `plugin.json` (Agent Plugins 1.0) is read by Codex, VS Code, and Copilot CLI. `.claude-plugin/plugin.json` is read by Claude Code. `.claude-plugin/marketplace.json` is the marketplace every client reads.
-  - Keep the name, version, and description identical across all three. Release Please bumps the versions.
-- **README:** list every skill in the README table.
-- **Commits:** use Conventional Commits, for example `feat(swe-dev): add <skill>`.
+- **One job per skill:** `skills/<name>/SKILL.md`. Do not add root `agents/`, `commands/`, or client-specific folders. Not every client loads them, so behavior would diverge.
+- **Names:** an imperative verb from the [verb table](#verbs), then its object, equal to the directory name, such as `verify-claims` (lowercase, hyphens, at most 64 chars). The object names what the skill works on in the words users bring, such as `claims`, `stuck-problems`, or `critical-systems`. No `swe-dev-` prefix: clients already namespace plugin skills, for example `/swe-dev:verify-claims` in Claude Code.
+- **Descriptions** (third person, at most 1024 chars): one sentence on what the skill does, then `Use when ...` with its triggers, then `Not for ...` naming the skill that owns each nearby job. Agents choose skills from the name and description alone, and some clients drop descriptions when many skills are installed, so overlapping names or triggers send requests to the wrong skill. If a new skill overlaps an existing one, sharpen or merge instead. A description may open with its own verb ("Verifies ...") but never with another skill's.
+- **Isolation:** give `context: fork` (with `background: false` and a quoted `argument-hint`) only to task-shaped review or research skills that should judge evidence in a fresh context, and include the "Running isolated" section from an existing isolated skill. Codex runs every skill inline, and that section keeps its behavior the same. Keep interactive skills inline.
+- **Explicit-only skills:** set `disable-model-invocation: true` and mirror it for Codex in `agents/openai.yaml` with `policy: allow_implicit_invocation: false`.
+- **Size:** `SKILL.md` holds the invariants, workflow, and output contract, under 500 lines. Long material goes in `references/`, one level deep, linked from `SKILL.md` with when to read it. Link other skills as `../<name>/SKILL.md`.
+- **Manifests:** `plugin.json` (Agent Plugins 1.0) is read by Codex, VS Code, and Copilot CLI; `.claude-plugin/plugin.json` by Claude Code; `.claude-plugin/marketplace.json` by every client. Keep name, version, and description identical across the three. Release Please bumps versions.
+- **Generated content:** the README skill table and the tables of contents in long reference files are generated. Never list or count skills by hand.
+- **Sources:** cite the evidence for a repo-wide rule in [REFERENCES.md](REFERENCES.md), and for one skill's method in that skill's `references/`. Commit messages say what changed, not where the idea came from.
+- **Commits:** Conventional Commits, for example `feat(swe-dev): add <skill>`.
 
-Before pushing, run:
+## Verbs
+
+A skill's verb says what kind of work it does, so people and agents can tell skills apart before reading a description. Each verb has one meaning. Two skills may share a verb when their objects differ. Add a verb only when none of these fits, give it a meaning no other row covers, and avoid vague verbs such as `check`, `handle`, `manage`, or `process`. The evidence for these rules is in [REFERENCES.md](REFERENCES.md#names).
+
+| Verb | Means |
+|---|---|
+| `assure` | Decide whether a change, made or proposed, is still justified by current evidence |
+| `audit` | Inspect an existing system or design against its invariants and failure modes |
+| `build` | Create concepts, analogies, or models that carry understanding to new problems |
+| `coach` | Help a person improve their own reasoning without doing the work for them |
+| `design` | Decide the shape of something before it is built, such as a loop or an interface |
+| `evaluate` | Judge whether an opportunity or option is worth a bet |
+| `examine` | Question a person to find what they understand and can regenerate |
+| `make` | Carry out a code change, from diagnosis to a tested, reviewable diff |
+| `optimize` | Reduce a measured cost such as latency, throughput, or memory |
+| `persuade` | Move an audience, honestly, to understand, decide, or act |
+| `solve` | Find a checked way forward on a problem that is stuck |
+| `verify` | Decide whether a claim someone made is demonstrated, bounded to the evidence |
+| `write` | Research and produce a durable reference document |
+
+## Check
+
+After adding or changing a skill, run:
 
 ```bash
 pip install pyyaml
-python scripts/validate.py
-python -m unittest discover -s skills/swe-dev-theoretical-minimum-finder/scripts
+python scripts/validate.py --fix
 ```
+
+`--fix` regenerates the derived content, then checks manifests, frontmatter, names against the verb table, links, and old names, and runs every skill's tests. CI runs the same check without `--fix`.

@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "swe-dev",
-      "description": "Engineering judgment for AI coding agents: 15 composable skills for rigorous design, review, verification, and reasoning.",
+      "description": "Engineering judgment for AI coding agents: composable skills for rigorous design, review, verification, and reasoning.",
       "version": "1.5.0",
       "source": "./"
     }

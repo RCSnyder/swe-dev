@@ -2,7 +2,7 @@
 
 **Problem:** AI coding agents produce code faster than anyone can judge it. Assumptions go unstated, claims go unchecked, old evidence goes stale, and changes ship that nobody can defend.
 
-**Solution:** 15 skills that load senior engineering judgment into your agent on demand. One set of files, the same behavior in Claude Code, Codex, VS Code, and Copilot CLI.
+**Solution:** Skills that load senior engineering judgment into your agent on demand, each with one job and clear boundaries. One set of files, the same behavior in Claude Code, Codex, VS Code, and Copilot CLI.
 
 ## Install
 
@@ -17,30 +17,32 @@ Start a new session after installing.
 
 ## Use
 
-Describe your task and the agent loads the matching skill. For reliable results, name the skill yourself: type `/` (`$` in Codex), pick a `swe-dev-` skill, and add your request.
+Describe the task and your agent loads the matching skill. To pick one yourself, type `/` (`$` in Codex), choose the skill, and name the target. In Claude Code:
 
 ```text
-/swe-dev-critical-systems-engineer audit the retry logic in payments/worker.py
+/swe-dev:audit-critical-systems payments/worker.py: are retries idempotent?
 ```
+
+**Isolated** skills start from a fresh context (a subagent, where the client supports one), so they judge the evidence rather than the conversation. Name what they should review; review skills given no target review your uncommitted diff. **Explicit only** skills run only when you pick them.
 
 ## Skills
 
-| Skill | Use it to |
-|---|---|
-| [high-bar-engineering](skills/swe-dev-high-bar-engineering/SKILL.md) | Make scoped, maintainable code changes with plans, tests, and self-review |
-| [critical-systems-engineer](skills/swe-dev-critical-systems-engineer/SKILL.md) | Audit long-lived systems for invariants, failure modes, and operability |
-| [performance-aware-engineering](skills/swe-dev-performance-aware-engineering/SKILL.md) | Design, profile, and optimize for latency, throughput, and resources |
-| [verifier-first-thinking](skills/swe-dev-verifier-first-thinking/SKILL.md) | Pressure-test claims and AI-written code you didn't author |
-| [change-assurance-engineer](skills/swe-dev-change-assurance-engineer/SKILL.md) | Review migrations and successor releases: what evidence still holds? |
-| [justified-change](skills/swe-dev-justified-change/SKILL.md) | Decide whether a consequential change is justified by current evidence |
-| [loop-systems-architect](skills/swe-dev-loop-systems-architect/SKILL.md) | Design bounded agent, CI, and release loops with recovery and escalation |
-| [evidence-gated-loop-design](skills/swe-dev-evidence-gated-loop-design/SKILL.md) | Specify lifecycle gates, evidence, and authority for long-running loops |
-| [structured-problem-solver](skills/swe-dev-structured-problem-solver/SKILL.md) | Get unstuck: define, explore, plan, execute, check, generalize |
-| [euclidean-argument-constructor](skills/swe-dev-euclidean-argument-constructor/SKILL.md) | Turn design rationales into proofs with explicit assumptions |
-| [rhetorical-engineering](skills/swe-dev-rhetorical-engineering/SKILL.md) | Write RFCs, PR descriptions, and incident reports that persuade honestly |
-| [conceptual-intelligence-architect](skills/swe-dev-conceptual-intelligence-architect/SKILL.md) | Turn vague ideas into concepts, analogies, and testable next steps |
-| [visible-thinking-coach](skills/swe-dev-visible-thinking-coach/SKILL.md) | Structure and stress-test reasoning before writing the answer |
-| [theoretical-minimum-coach](skills/swe-dev-theoretical-minimum-coach/SKILL.md) | Find and test the smallest foundation for a field, interactively |
-| [theoretical-minimum-finder](skills/swe-dev-theoretical-minimum-finder/SKILL.md) | Write a one-shot, source-grounded theoretical-minimum dossier (explicit invoke only) |
+<!-- skills:start -->
+| Skill | What it does | Runs |
+|---|---|---|
+| [assure-consequential-changes](skills/assure-consequential-changes/SKILL.md) | Decides whether a consequential change is still justified by current evidence, authority, and recoverability. | isolated |
+| [audit-critical-systems](skills/audit-critical-systems/SKILL.md) | Audits critical-system code or designs for invariants, failure semantics, abstraction legitimacy, and operability. | isolated |
+| [build-concepts-and-analogies](skills/build-concepts-and-analogies/SKILL.md) | Builds concepts, analogies, and conceptual blends, and checks whether a cross-domain transfer is structural or superficial. | inline |
+| [coach-visible-reasoning](skills/coach-visible-reasoning/SKILL.md) | Coaches students to make essay, exam, and interview reasoning visible and tested instead of ghostwriting answers. | inline |
+| [design-agent-loops](skills/design-agent-loops/SKILL.md) | Designs and audits recurring agent, CI/release, and autonomous-science loops as small, testable control systems. | inline |
+| [evaluate-technology-bets](skills/evaluate-technology-bets/SKILL.md) | Evaluates technology-driven opportunities and the durability of an advantage, ending in a cheap first test and kill criteria. | inline |
+| [examine-theoretical-minimums](skills/examine-theoretical-minimums/SKILL.md) | Finds the smallest foundation a field requires and examines whether a learner can regenerate, use, and defend it. | inline |
+| [make-high-bar-changes](skills/make-high-bar-changes/SKILL.md) | Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. | inline |
+| [optimize-performance](skills/optimize-performance/SKILL.md) | Estimates, measures, and improves latency, throughput, and resource cost with cost models, napkin math, and profiling. | inline |
+| [persuade-stakeholders](skills/persuade-stakeholders/SKILL.md) | Shapes engineering writing so a named audience is honestly moved to understand, decide, or act. | inline |
+| [solve-stuck-problems](skills/solve-stuck-problems/SKILL.md) | Turns stuck or ill-defined engineering problems into a defined problem space, plan, verifier, and checked next move. | inline |
+| [verify-claims](skills/verify-claims/SKILL.md) | Verifies engineering claims as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. | isolated |
+| [write-theoretical-minimum-dossiers](skills/write-theoretical-minimum-dossiers/SKILL.md) | Researches a field and writes one source-grounded Markdown dossier of its theoretical minimum, with a mastery exam. | isolated, explicit only |
+<!-- skills:end -->
 
-MIT licensed. Contributing: see [AGENTS.md](AGENTS.md).
+MIT licensed. To add a skill, see [AGENTS.md](AGENTS.md); for the research behind the design, see [REFERENCES.md](REFERENCES.md).

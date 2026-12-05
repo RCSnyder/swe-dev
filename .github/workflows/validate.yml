@@ -17,8 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
-      - run: python scripts/validate.py
-      - run: for d in skills/*/scripts; do python -m unittest discover -s "$d" -p "test_*.py" || exit 1; done
+      - name: Validate manifests and skills, run skill tests
+        run: python scripts/validate.py
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

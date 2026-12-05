@@ -1,6 +1,6 @@
 ---
 name: verify-claims
-description: "Verifies engineering claims in a fresh context as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. Use when a PR, AI-generated diff, agent report, spec, ADR, RFC, design rationale, incident explanation, or source asserts that something is safe, correct, complete, or done, or when an existing argument needs an independent check, reductio, case split, or repair. Not for building an argument, scoping a request, or writing acceptance criteria (construct-euclidean-arguments), re-justifying a migration or successor change (assure-consequential-changes), testing a person's understanding (examine-theoretical-minimums), analogies (build-concepts-and-analogies), or persuasion (persuade-stakeholders)."
+description: "Verifies engineering claims in a fresh context as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. Use when a PR, AI-generated diff, agent report, spec, ADR, RFC, design rationale, incident explanation, or source asserts that something is safe, correct, complete, or done, or when an existing argument needs an independent check, reductio, case split, or repair. Not for building an argument, scoping a request, or writing acceptance criteria (construct-euclidean-arguments), designing or reviewing an API (design-apis), re-justifying a migration or successor change (assure-consequential-changes), testing a person's understanding (examine-theoretical-minimums), analogies (build-concepts-and-analogies), or persuasion (persuade-stakeholders)."
 argument-hint: "The claim or artifact to verify: PR, diff or commit range, file paths, spec, or quoted claim"
 context: fork
 background: false
@@ -222,6 +222,7 @@ When the whole request is one of these jobs, name the skill that fits and stop; 
 - Whether a person actually understands X rather than recognizing it: [examine-theoretical-minimums](../examine-theoretical-minimums/SKILL.md).
 - Whether an analogy or cross-domain transfer holds, or generating ideas, blends, and concepts: [build-concepts-and-analogies](../build-concepts-and-analogies/SKILL.md).
 - Which skills or advantages will last, or whether an opportunity is worth a bet: [evaluate-technology-bets](../evaluate-technology-bets/SKILL.md).
+- Designing or reviewing an API or other interface contract: [design-apis](../design-apis/SKILL.md).
 - Presenting a verified argument to an audience: [persuade-stakeholders](../persuade-stakeholders/SKILL.md).
 - Finding a solution path before there is a claim to prove: [solve-stuck-problems](../solve-stuck-problems/SKILL.md).
 - Building an argument, scoping a request, or writing acceptance criteria before the work, with the person who owns them: [construct-euclidean-arguments](../construct-euclidean-arguments/SKILL.md).

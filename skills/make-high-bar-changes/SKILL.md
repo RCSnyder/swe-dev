@@ -1,6 +1,6 @@
 ---
 name: make-high-bar-changes
-description: "Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. Use when the user wants a merge-ready fix, feature, or refactor in a shared or long-lived codebase (library, framework, service, public API), asks for a high-bar or reviewer-ready change, or must keep backward compatibility. Not for quick scripts, prototypes, or one-line edits, performance work (optimize-performance), system audits (audit-critical-systems), stuck or vague problems (solve-stuck-problems), or consequential migrations (assure-consequential-changes)."
+description: "Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. Use when the user wants a merge-ready fix, feature, or refactor in a shared or long-lived codebase (library, framework, service, public API), asks for a high-bar or reviewer-ready change, or must keep backward compatibility. Not for quick scripts, prototypes, or one-line edits, designing an API or other interface contract (design-apis), performance work (optimize-performance), system audits (audit-critical-systems), stuck or vague problems (solve-stuck-problems), or consequential migrations (assure-consequential-changes)."
 argument-hint: "The change to make (bug, feature, or refactor) and any constraints"
 ---
 
@@ -40,6 +40,7 @@ At IC4, also ask what behavior must remain unchanged, which files are authoritat
 
 Send other work to the skill that owns it instead of stretching this one:
 
+- Designing or reviewing an interface contract before implementing it (operations, errors, versioning, deprecation): [design-apis](../design-apis/SKILL.md).
 - Performance work (latency, throughput, memory, profiling, benchmarks): [optimize-performance](../optimize-performance/SKILL.md).
 - A stuck, vague, or failed-first-attempt problem: [solve-stuck-problems](../solve-stuck-problems/SKILL.md).
 - A migration, successor release, or other consequential change: [assure-consequential-changes](../assure-consequential-changes/SKILL.md).

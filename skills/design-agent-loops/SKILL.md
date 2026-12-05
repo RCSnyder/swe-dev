@@ -1,6 +1,6 @@
 ---
 name: design-agent-loops
-description: "Designs and audits recurring agent, CI/release, and autonomous-science loops as small, testable control systems. Use when work repeats, persists across sessions, or acts on the world and needs a loop contract, safety and liveness invariants, a named state machine, promotion gates (staging, canary, approval) or other source-bound evidence gates, requirement-to-code traceability and invalidation, failure routing and rollback, budgets and stop rules, effect-boundary authority, or admission gates for self-improvement. Not for one-shot coding, getting unstuck on one problem (solve-stuck-problems), or judging whether one specific change is justified (assure-consequential-changes)."
+description: "Designs and audits recurring agent, CI/release, and autonomous-science loops as small, testable control systems. Use when work repeats, persists across sessions, or acts on the world and needs a loop contract, safety and liveness invariants, a named state machine, promotion gates (staging, canary, approval) or other source-bound evidence gates, requirement-to-code traceability and invalidation, failure routing and rollback, budgets and stop rules, effect-boundary authority, or admission gates for self-improvement. Not for one-shot coding, getting unstuck on one problem (solve-stuck-problems), judging whether one specific change is justified (assure-consequential-changes), or designing the tools and APIs an agent calls (design-apis)."
 argument-hint: "The workflow or loop to design, audit, or harden, and what it is allowed to do"
 ---
 
@@ -55,7 +55,7 @@ Use class 2 or 3 when any of these are true:
 Do not produce a seven-layer architecture, a semantic graph, or a research
 survey when a test, reproduction, design decision, or short checklist is enough.
 
-One-shot work, including getting unstuck on a single problem, belongs to [solve-stuck-problems](../solve-stuck-problems/SKILL.md). Judging whether one specific change is still justified belongs to [assure-consequential-changes](../assure-consequential-changes/SKILL.md).
+One-shot work, including getting unstuck on a single problem, belongs to [solve-stuck-problems](../solve-stuck-problems/SKILL.md). Judging whether one specific change is still justified belongs to [assure-consequential-changes](../assure-consequential-changes/SKILL.md). Designing the tools, APIs, or MCP surface an agent calls belongs to [design-apis](../design-apis/SKILL.md).
 
 ## Workflow
 

@@ -36,6 +36,7 @@ Describe the task and your agent loads the matching skill. To pick one yourself,
 | [coach-visible-reasoning](skills/coach-visible-reasoning/SKILL.md) | Coaches students to make essay, exam, and interview reasoning visible and tested instead of ghostwriting answers. | inline |
 | [construct-euclidean-arguments](skills/construct-euclidean-arguments/SKILL.md) | Constructs problem statements and arguments in Euclid's form: terms defined, implied requests and hidden assumptions made explicit, and each conclusion proved. | inline |
 | [design-agent-loops](skills/design-agent-loops/SKILL.md) | Designs and audits recurring agent, CI/release, and autonomous-science loops as small, testable control systems. | inline |
+| [design-apis](skills/design-apis/SKILL.md) | Designs, reviews, and evolves APIs and other interfaces as long-lived contracts, starting from consumer jobs, invariants, and failure modes. | inline |
 | [evaluate-technology-bets](skills/evaluate-technology-bets/SKILL.md) | Evaluates technology-driven opportunities and the durability of an advantage, ending in a cheap first test and kill criteria. | inline |
 | [examine-theoretical-minimums](skills/examine-theoretical-minimums/SKILL.md) | Finds the smallest foundation a field requires and examines whether a learner can regenerate, use, and defend it. | inline |
 | [make-high-bar-changes](skills/make-high-bar-changes/SKILL.md) | Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. | inline |

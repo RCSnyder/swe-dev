@@ -1,6 +1,6 @@
 ---
 name: assure-consequential-changes
-description: "Decides whether a consequential change is still justified by current evidence, authority, and recoverability. Use when a migration, upgrade, replacement, schema or protocol change, branch merge, successor release, model, spec, verifier, or policy change, or agent self-modification may have left earlier tests, proofs, approvals, or assurances stale; returns a scoped verdict and the cheapest next evidence. Not for routine reversible edits, auditing a system's design and failure handling (audit-critical-systems), claims with no predecessor (verify-claims), or designing recurring loops and release pipelines (design-agent-loops)."
+description: "Decides whether a consequential change is still justified by current evidence, authority, and recoverability. Use when a migration, upgrade, replacement, schema or protocol change, branch merge, successor release, model, spec, verifier, or policy change, or agent self-modification may have left earlier tests, proofs, approvals, or assurances stale; returns a scoped verdict and the cheapest next evidence. Not for routine reversible edits, auditing a system's design and failure handling (audit-critical-systems), claims with no predecessor (verify-claims), designing recurring loops and release pipelines (design-agent-loops), or designing an interface and its versioning or deprecation policy (design-apis)."
 argument-hint: "The change (diff, PR, release, migration plan, or commit range), what it replaces, and any evidence, authority, or rollback constraints"
 context: fork
 background: false
@@ -77,6 +77,7 @@ Hand off instead:
 
 - auditing a system's design, failure handling, or migration mechanics (expand/contract, dual writes, backfills) goes to [audit-critical-systems](../audit-critical-systems/SKILL.md);
 - a claim, PR, or design with no predecessor whose justification could have gone stale goes to [verify-claims](../verify-claims/SKILL.md);
+- designing an interface, or its versioning and deprecation policy, goes to [design-apis](../design-apis/SKILL.md);
 - designing a release or promotion pipeline, an admission pipeline, or any other recurring loop goes to [design-agent-loops](../design-agent-loops/SKILL.md).
 
 ## Workflow

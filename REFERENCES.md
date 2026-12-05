@@ -33,7 +33,7 @@ Sources for the repo-wide rules in [AGENTS.md](AGENTS.md). Research behind a sin
 
 ## Names
 
-No study compares gerund, imperative, and noun-phrase skill names head to head. The evidence shows that agents read names, that a name can outweigh its description, and that a name helps when it is meaningful, distinct from its siblings, and consistent with the rest of the set. API naming convention settles the form: an operation someone invokes is an imperative verb and its object, with verbs from a small vocabulary in which each verb has one meaning. The [verb table](AGENTS.md#verbs) is that vocabulary.
+No study compares gerund, imperative, and noun-phrase skill names head to head. The evidence shows that agents read names, that a name can outweigh its description, and that a name helps when it is meaningful, distinct from its siblings, and consistent with the rest of the set. API naming convention settles the form: an operation someone invokes is an imperative verb and its object, with verbs from a small vocabulary in which each verb has one meaning. The [verb table](AGENTS.md#verbs) is that vocabulary, and [design-apis](skills/design-apis/references/ergonomics.md#naming) applies the same rules to interfaces in general.
 
 What agents do with names:
 

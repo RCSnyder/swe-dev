@@ -40,7 +40,7 @@ Before changing public behavior, you must identify whether the change affects:
 - performance expectations;
 - compatibility with previous versions.
 
-Public API changes require stronger justification than internal refactors.
+Public API changes require stronger justification than internal refactors. This file covers changing an existing interface safely; to design a new one or plan its versioning and deprecation, use [design-apis](../../design-apis/SKILL.md).
 
 Prefer additive changes over breaking changes.
 

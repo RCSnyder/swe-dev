@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Rhetorical Engineering"
+name: swe-dev-rhetorical-engineering
 description: "Builds evidence-aware engineering discourse: audience and situation first, thesis before polish, fact ledger before confidence, objections before final draft, action design without manipulation, and eval-driven revision."
 argument-hint: "Paste a draft, idea, proposal, RFC, PR description, incident report, strategy memo, launch narrative, argument, or audience situation. Say whether you want diagnosis, invention, arrangement, refutation, rewrite, risk review, final artifact, or practice loop."
 ---

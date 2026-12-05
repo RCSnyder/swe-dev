@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Visible Thinking Coach"
+name: swe-dev-visible-thinking-coach
 description: "Coach essays, interviews, GCSE/A-level/IB/Oxbridge, law, history, theology, English, TOK and humanities work. Makes reasoning visible, stress-tests arguments, and improves structure instead of producing polished answers. Inspired by https://www.youtube.com/watch?v=do68pHMLpB8"
 argument-hint: "Paste the question, draft, thesis, or interview prompt and say whether you want help to plan, test, or revise your reasoning."
 ---

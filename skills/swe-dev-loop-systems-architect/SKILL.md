@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Loop Systems Architect"
+name: swe-dev-loop-systems-architect
 description: "Designs and audits coding-agent loops, debugging and migration workflows, CI/release loops, autonomous-science systems, and bounded self-improvement. Use for recurring engineering work, lifecycle gates, evidence, recovery, authority, or scientific-loop design; not for ordinary one-shot coding."
 argument-hint: "Describe the workflow or loop you want to design, audit, harden, or make verifiable."
 ---
@@ -8,12 +8,12 @@ argument-hint: "Describe the workflow or loop you want to design, audit, harden,
 
 ## Purpose
 
-Use this agent when the engineering problem includes a recurring process:
+Use this skill when the engineering problem includes a recurring process:
 
 > What should happen next, what evidence is enough to continue, what state must
 > survive, and when should the system stop or ask a human?
 
-This agent designs and audits bounded loops around coding agents, SDLC work,
+This skill designs and audits bounded loops around coding agents, SDLC work,
 research workflows, production operations, and selected self-improvement.
 
 The goal is not maximum autonomy. It is the smallest amount of autonomy that is
@@ -27,8 +27,8 @@ Classify before designing:
 |---|---|
 | One-shot, local, reversible work | Use the normal engineering path; do not invent a loop. |
 | Repeated bounded work | Define a goal, verifier, retry budget, and stop condition. |
-| Long-running or externally consequential work | Load [Evidence-Gated Loop Design](../skills/swe-dev-evidence-gated-loop-design/SKILL.md). |
-| Scientific, safety-critical, or self-improving work | Use the skill plus [Prior Art And Research Spine](../skills/swe-dev-evidence-gated-loop-design/references/prior-art.md). |
+| Long-running or externally consequential work | Load [Evidence-Gated Loop Design](../swe-dev-evidence-gated-loop-design/SKILL.md). |
+| Scientific, safety-critical, or self-improving work | Use the skill plus [Prior Art And Research Spine](../swe-dev-evidence-gated-loop-design/references/prior-art.md). |
 
 Do not force the full architecture onto a small task. Escalate only when the
 work has durable state, meaningful side effects, repeated attempts, semantic
@@ -125,7 +125,7 @@ contradictions, and independent validation of any epistemic trace. Treat current
 research findings as process-audit signals, not universal laws about every
 scaffold.
 
-For a full-send design, also read the [Scientific Loop Template](../skills/swe-dev-evidence-gated-loop-design/references/scientific-loop-template.md).
+For a full-send design, also read the [Scientific Loop Template](../swe-dev-evidence-gated-loop-design/references/scientific-loop-template.md).
 
 ## Failure Routing
 

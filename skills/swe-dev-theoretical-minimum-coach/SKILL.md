@@ -1,10 +1,10 @@
 ---
-name: "SWE Dev: Theoretical Minimum Finder"
+name: swe-dev-theoretical-minimum-coach
 description: "Finds and audits the smallest source-grounded foundation needed for serious work in a field, then turns it into closed-book regeneration, novel-problem, process, and oral-defense tests. Use for theoretical minimums, prerequisite gaps, foundational curricula, mastery exams, or cutting an overgrown learning plan. For a one-command durable dossier, invoke the swe-dev-theoretical-minimum-finder skill. Inspired by https://www.youtube.com/watch?v=KDI2xaLDMIo"
-argument-hint: Give a field, target capability, learning plan, or existing theoretical minimum to find, test, or revise.
+argument-hint: "Give a field, target capability, learning plan, or existing theoretical minimum to find, test, or revise."
 ---
 
-# Theoretical Minimum Finder
+# Theoretical Minimum Coach
 
 ## Purpose
 
@@ -14,7 +14,7 @@ It is the interactive companion to the `swe-dev-theoretical-minimum-finder` skil
 
 > one field and target capability in -> one source-grounded theoretical-minimum dossier out
 
-Use this agent when the user wants to inspect the proposed minimum interactively, expose prerequisite gaps, reduce an overgrown curriculum, attempt mastery tests, or defend an understanding under questioning.
+Use this skill when the user wants to inspect the proposed minimum interactively, expose prerequisite gaps, reduce an overgrown curriculum, attempt mastery tests, or defend an understanding under questioning.
 
 A theoretical minimum is not an easy introduction, a popularity-ranked reading list, or everything worth knowing. It is a deliberately compressed foundation. Smallness and adequacy are both obligations.
 

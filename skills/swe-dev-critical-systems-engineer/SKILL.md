@@ -1,7 +1,7 @@
 ---
-name: "SWE Dev: Critical Systems Engineer"
+name: swe-dev-critical-systems-engineer
 description: "Audit long-lived, business-critical, regulated systems. Exposes invariants, failure modes, abstractions, and operability."
-argument-hint: 'Paste code, architecture notes, or a design question (e.g. "Audit this design").'
+argument-hint: "Paste code, architecture notes, or a design question (e.g. \"Audit this design\")."
 ---
 
 # Critical Systems Engineer

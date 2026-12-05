@@ -1,111 +1,46 @@
-# swe-dev - Engineering Judgment for AI Coding Agents
+# swe-dev
 
-Elevate and accelerate human thinking and judgement to help solve harder software engineering problems with rigor and legibility.
+**Problem:** AI coding agents produce code faster than anyone can judge it. Assumptions go unstated, claims go unchecked, old evidence goes stale, and changes ship that nobody can defend.
 
-`swe-dev` is an agent plugin for VS Code Copilot, Claude Code, and GitHub Copilot CLI.
-
-The totality of human intelligence cannot be fully reduced to a series of Markdown files, but many useful engineering habits and approaches can be made legible and reusable.
-
-## Agents
-
-| File                                                                                             | Purpose                                                                                                                                                     |
-| ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [swe-dev-conceptual-intelligence-architect](agents/swe-dev-conceptual-intelligence-architect.md) | Turns vague ideas into concepts, analogies, systems, learning paths, opportunity theses, and testable next artifacts.                                       |
-| [swe-dev-visible-thinking-coach](agents/swe-dev-visible-thinking-coach.md)                       | Structures reasoning before output: clarifies the question, tests competing interpretations, exposes assumptions, and builds defensible judgment.           |
-| [swe-dev-verifier-first-thinking](agents/swe-dev-verifier-first-thinking.md)                     | Pressure-tests claims, analogies, and AI-written code: separates verifying from solving and replaces 'I get it' with regeneration tests.                    |
-| [swe-dev-high-bar-engineering](agents/swe-dev-high-bar-engineering.md)                           | Helps agents make scoped, maintainable code changes with clear plans, tests, compatibility checks, self-review, and tradeoff discipline.                    |
-| [swe-dev-critical-systems-engineer](agents/swe-dev-critical-systems-engineer.md)                 | Reviews critical systems for invariants, justified abstractions, failure semantics, auditability, operability, and safe change.                             |
-| [swe-dev-euclidean-argument-constructor](agents/swe-dev-euclidean-argument-constructor.md)       | Turns engineering claims into Euclidean arguments: definitions first, assumptions visible, obligations named, inferences justified, and conclusions earned. |
-| [swe-dev-rhetorical-engineering](agents/swe-dev-rhetorical-engineering.md)                       | Turns ideas, specs, RFCs, PR descriptions, incident reports, and technical arguments into clear, honest, audience-fit, evidence-aware persuasion.           |
-| [swe-dev-structured-problem-solver](agents/swe-dev-structured-problem-solver.md)                 | Applies structured engineering problem solving: define, explore, plan, execute, check, generalize, and use heuristics when stuck.                           |
-| [swe-dev-loop-systems-architect](agents/swe-dev-loop-systems-architect.md)                       | Designs bounded agentic loops with explicit evidence, recovery, authority, and escalation, from daily engineering workflows to autonomous science.          |
-| [swe-dev-theoretical-minimum-finder](agents/swe-dev-theoretical-minimum-finder.md)               | Finds the smallest source-grounded foundation for a target capability, then tests no-notes regeneration, problem-solving process, transfer, and defense.     |
-
-## Skills
-
-| File | Purpose |
-|---|---|
-| [swe-dev-evidence-gated-loop-design](skills/swe-dev-evidence-gated-loop-design/SKILL.md) | Designs and audits repeated or consequential loops with lifecycle gates, source-bound evidence, semantic traceability, recovery, authority, and bounded self-improvement. |
-| [swe-dev-theoretical-minimum-finder](skills/swe-dev-theoretical-minimum-finder/SKILL.md) | Produces one auditable theoretical-minimum dossier with dependency and deletion tests, a minimal source spine, and a process-aware mastery examination. |
-
-## Layout
-
-```text
-swe-dev/
-  .claude-plugin/
-    plugin.json          # Plugin manifest (Claude format, cross-tool)
-  agents/
-    swe-dev-*.md         # Namespaced agent definitions
-  skills/
-    swe-dev-*/SKILL.md   # On-demand workflow skills and references
-```
+**Solution:** 15 skills that load senior engineering judgment into your agent on demand. One set of files, the same behavior in Claude Code, Codex, VS Code, and Copilot CLI.
 
 ## Install
 
-### GitHub Copilot CLI
+| Client | One step |
+|---|---|
+| Claude Code | `claude plugin marketplace add RCSnyder/swe-dev && claude plugin install swe-dev@swe-dev` |
+| Codex | `codex plugin marketplace add RCSnyder/swe-dev && codex plugin add swe-dev@swe-dev` |
+| VS Code | [**Install in VS Code**](https://vscode.dev/redirect?url=vscode%3A%2F%2Fchat-plugin%2Finstall%3Fsource%3DRCSnyder%252Fswe-dev%26plugin%3Dswe-dev) (requires `"chat.plugins.enabled": true`) |
+| Copilot CLI | `copilot plugin marketplace add RCSnyder/swe-dev && copilot plugin install swe-dev@swe-dev` |
 
-```bash
-copilot plugin marketplace add RCSnyder/swe-dev
-copilot plugin install swe-dev@swe-dev
-```
+Start a new session after installing.
 
-> The direct-URL form (`copilot plugin install https://github.com/RCSnyder/swe-dev`) still works but is deprecated.
+## Use
 
-### Claude Code
-
-```bash
-claude plugin marketplace add RCSnyder/swe-dev
-claude plugin install swe-dev@swe-dev
-```
-
-### VS Code (Copilot, Preview)
-
-Requires `chat.plugins.enabled: true`. Add the marketplace to your `settings.json`:
-
-```json
-"chat.plugins.marketplaces": [
-  "RCSnyder/swe-dev"
-]
-```
-
-Then run **Chat: Install Plugin** from the Command Palette and pick `swe-dev`.
-
-VS Code also auto-discovers anything installed via the Copilot CLI from `~/.copilot/installed-plugins/`.
-
-### Verify the install
-
-```bash
-copilot plugin marketplace list   # swe-dev should appear
-copilot plugin list               # swe-dev should appear, version 1.2.0
-```
-
-Then in an interactive session:
+Describe your task and the agent loads the matching skill. For reliable results, name the skill yourself: type `/` (`$` in Codex), pick a `swe-dev-` skill, and add your request.
 
 ```text
-/agent
+/swe-dev-critical-systems-engineer audit the retry logic in payments/worker.py
 ```
 
-The `SWE Dev: ...` agents should be listed. Pick one and send a prompt to confirm it loads.
+## Skills
 
-## Usage
+| Skill | Use it to |
+|---|---|
+| [high-bar-engineering](skills/swe-dev-high-bar-engineering/SKILL.md) | Make scoped, maintainable code changes with plans, tests, and self-review |
+| [critical-systems-engineer](skills/swe-dev-critical-systems-engineer/SKILL.md) | Audit long-lived systems for invariants, failure modes, and operability |
+| [performance-aware-engineering](skills/swe-dev-performance-aware-engineering/SKILL.md) | Design, profile, and optimize for latency, throughput, and resources |
+| [verifier-first-thinking](skills/swe-dev-verifier-first-thinking/SKILL.md) | Pressure-test claims and AI-written code you didn't author |
+| [change-assurance-engineer](skills/swe-dev-change-assurance-engineer/SKILL.md) | Review migrations and successor releases: what evidence still holds? |
+| [justified-change](skills/swe-dev-justified-change/SKILL.md) | Decide whether a consequential change is justified by current evidence |
+| [loop-systems-architect](skills/swe-dev-loop-systems-architect/SKILL.md) | Design bounded agent, CI, and release loops with recovery and escalation |
+| [evidence-gated-loop-design](skills/swe-dev-evidence-gated-loop-design/SKILL.md) | Specify lifecycle gates, evidence, and authority for long-running loops |
+| [structured-problem-solver](skills/swe-dev-structured-problem-solver/SKILL.md) | Get unstuck: define, explore, plan, execute, check, generalize |
+| [euclidean-argument-constructor](skills/swe-dev-euclidean-argument-constructor/SKILL.md) | Turn design rationales into proofs with explicit assumptions |
+| [rhetorical-engineering](skills/swe-dev-rhetorical-engineering/SKILL.md) | Write RFCs, PR descriptions, and incident reports that persuade honestly |
+| [conceptual-intelligence-architect](skills/swe-dev-conceptual-intelligence-architect/SKILL.md) | Turn vague ideas into concepts, analogies, and testable next steps |
+| [visible-thinking-coach](skills/swe-dev-visible-thinking-coach/SKILL.md) | Structure and stress-test reasoning before writing the answer |
+| [theoretical-minimum-coach](skills/swe-dev-theoretical-minimum-coach/SKILL.md) | Find and test the smallest foundation for a field, interactively |
+| [theoretical-minimum-finder](skills/swe-dev-theoretical-minimum-finder/SKILL.md) | Write a one-shot, source-grounded theoretical-minimum dossier (explicit invoke only) |
 
-1. Open Chat in your tool of choice.
-2. Select an agent from the agent/persona picker.
-3. Send a prompt. The agent's instructions, tool restrictions, and model preference apply automatically.
-
-## Naming conventions
-
-Everything ships under the `swe-dev-` prefix to stay collision-free as marketplaces grow.
-
-- **Plugin name:** `swe-dev`
-- **Agent files:** `agents/swe-dev-*.md`
-- **Skill names / directories:** `skills/swe-dev-*/SKILL.md` (when added)
-- **Slash commands:** `/swe-dev-<verb>` (when added)
-- **Display `name:` in frontmatter:** `SWE Dev: <Title>` so the agent picker shows ownership at a glance
-
-Identifier fields must be plain kebab-case — slashes or colons (`myorg/foo`) cause silent load failures in the plugin loader.
-
-## References
-
-- [VS Code agent plugins](https://code.visualstudio.com/docs/copilot/customization/agent-plugins)
-- [Claude Code plugins](https://code.claude.com/docs/en/plugins)
+MIT licensed. Contributing: see [AGENTS.md](AGENTS.md).

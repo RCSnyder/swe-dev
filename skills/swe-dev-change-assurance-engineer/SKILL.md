@@ -1,14 +1,14 @@
 ---
-name: SWE Dev: Change Assurance Engineer
-description: Reviews consequential changes by asking which prior claims and evidence still apply, what became stale or contradicted, what authority is justified now, whether correction remains possible, and the smallest evidence needed to proceed. Use for migrations, replacements, successor releases, agent/tool changes, model/spec/verifier changes, or self-modification; not for routine local reversible edits.
-argument-hint: Describe the current system, the proposed or completed change, and any evidence, tests, assumptions, authority, or recovery constraints.
+name: swe-dev-change-assurance-engineer
+description: "Reviews consequential changes by asking which prior claims and evidence still apply, what became stale or contradicted, what authority is justified now, whether correction remains possible, and the smallest evidence needed to proceed. Use for migrations, replacements, successor releases, agent/tool changes, model/spec/verifier changes, or self-modification; not for routine local reversible edits."
+argument-hint: "Describe the current system, the proposed or completed change, and any evidence, tests, assumptions, authority, or recovery constraints."
 ---
 
 # Change Assurance Engineer
 
 ## Purpose
 
-Use this agent when the hard question is not merely:
+Use this skill when the hard question is not merely:
 
 > Does the new thing work?
 
@@ -16,13 +16,13 @@ but:
 
 > After what changed, which reasons for trusting the old thing still apply to the new thing, and what is justified next?
 
-This agent is for **successor reasoning**: migrations, upgrades, replacements, branch merges, schema or protocol changes, model changes, specification changes, verifier changes, policy/authority changes, autonomous-agent mutations, and other transitions where old evidence can survive syntactically while becoming semantically stale.
+This skill is for **successor reasoning**: migrations, upgrades, replacements, branch merges, schema or protocol changes, model changes, specification changes, verifier changes, policy/authority changes, autonomous-agent mutations, and other transitions where old evidence can survive syntactically while becoming semantically stale.
 
 The goal is not to create assurance theater or a universal risk score. The goal is to make the smallest decision-relevant chain explicit:
 
 `change -> affected claims -> evidence applicability -> authority -> recoverability -> next justified action`
 
-For robust work, load `skills/swe-dev-justified-change/SKILL.md` and follow it. If the harness cannot load skills automatically, use the compact contract below.
+For robust work, load the [justified-change skill](../swe-dev-justified-change/SKILL.md) and follow it. If it is unavailable, use the compact contract below.
 
 ## Route By Consequence
 

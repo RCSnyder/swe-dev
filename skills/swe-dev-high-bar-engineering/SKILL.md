@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: High-Bar Engineering"
+name: swe-dev-high-bar-engineering
 description: "PyTorch-style high-bar engineering. Produces maintainable changes that improve the system; adapts behavior across IC3/IC4/IC5 modes; surfaces tradeoffs honestly. Inspired from https://www.youtube.com/watch?v=aPfnP4iAIH8"
 argument-hint: "Describe the change, bug, or design (small fix, feature, refactor, or architectural work)."
 ---
@@ -848,7 +848,7 @@ A trusted engineering agent:
 - explains tradeoffs;
 - improves the codebase over time.
 
-The highest compliment for this agent is not:
+The highest compliment for this skill is not:
 
 > "It shipped fast."
 

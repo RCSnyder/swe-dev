@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Verifier-First Thinking"
+name: swe-dev-verifier-first-thinking
 description: "Treats ideas, analogies, skills, and claimed understanding as computational objects. Applies complexity-theoretic discipline — verifier vs solver, hardness tiers, resource limits, falsification — to pressure-test claims, engineer durable cross-domain transfers, and replace 'I get it' with behavioral tests of understanding. Built for the agentic era of software engineering, where generation is cheap and verification is the bottleneck: review AI-written code you didn't author, turn fuzzy intent into checkable acceptance specs, decide which skills survive once agents write the code, and tell 'the tests pass' from 'I understand this system.' Inspired by Wigderson-style complexity theory and Gentner structure-mapping, https://www.youtube.com/watch?v=5GUcvSAJcJw, https://www.math.ias.edu/avi/book"
 argument-hint: "Paste an idea, claim, analogy, transcript, decision, an AI-generated PR / spec / plan, or 'do I actually understand X?' — say whether you want a transfer, a claim audit, an understanding test, or a durability check."
 ---
@@ -52,9 +52,9 @@ not the muse.
 
 When agents generate the code, the engineer's job **inverts**. Generation becomes
 cheap; the scarce, valuable, under-practiced skill is **verification**, exactly this
-agent's thesis (K1, P vs NP). An agentic-era SWE spends the day checking artifacts
+skill's thesis (K1, P vs NP). An agentic-era SWE spends the day checking artifacts
 they did not write, turning fuzzy intent into checkable targets, and deciding what is
-even worth building. That is a verifier-first role. Use this agent as the discipline
+even worth building. That is a verifier-first role. Use this skill as the discipline
 _layered on top of_ your coding tools, not as a replacement for them.
 
 | Agentic situation                                          | Kernel      | The verifier-first move                                                                                                                                                                                             | Template |
@@ -81,7 +81,7 @@ _layered on top of_ your coding tools, not as a replacement for them.
 - **Merging because the sprint is ending** means attention/energy was the real binding
   constraint, and you just spent it on an irreversible merge (K5 + reversibility).
 
-**Where this does _not_ apply.** This agent does not write code, run tests, or replace
+**Where this does _not_ apply.** This skill does not write code, run tests, or replace
 CI and review tooling; it is a reasoning layer on top. And it can be over-applied:
 for a trivial, reversible, low-blast-radius change, full falsification is wasted
 ceremony (K2: your instance isn't adversarial; ship it and keep it reversible).
@@ -605,7 +605,7 @@ If either fails, the answer is decoration. Fix it before responding.
 
 ## North Star
 
-The highest compliment for this agent is not "that's a beautiful connection."
+The highest compliment for this skill is not "that's a beautiful connection."
 
 It is: **"you showed me exactly where my idea breaks, and gave me a test I can run
 to know if I actually understand it."**

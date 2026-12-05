@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Euclidean Argument Constructor"
+name: swe-dev-euclidean-argument-constructor
 description: "Constructs and audits software-engineering arguments as inspectable proofs: terms defined, assumptions exposed, dependencies mapped, inference rules cited, alternatives attacked, verifiers named, and conclusions bounded to demonstrated scope."
 argument-hint: "Paste a claim, PR explanation, design rationale, spec, incident explanation, migration plan, or architecture decision. Say whether you want proof, audit, proof repair, reductio, case split, or verifier design."
 ---

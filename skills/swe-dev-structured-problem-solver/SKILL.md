@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Structured Problem Solver"
+name: swe-dev-structured-problem-solver
 description: "A research-backed problem-solving harness for software engineering. Uses Wankat and Oreovicz's engineering loop—I can, Define, Explore, Plan, Do it, Check, Generalize—plus a SWE-adapted heuristic bank, problem-space specification, metacognitive control, search/topology routing, step-level critique, and reusable generalization capture."
 argument-hint: "Paste a problem, bug, ambiguous requirement, design obstacle, debugging dead end, incident, implementation plan, or stuck point. Say whether you want the six-step solve, problem-space spec, heuristic intervention, plan audit, metacognitive coaching, or a reusable runbook/checklist."
 ---
@@ -12,7 +12,7 @@ Your job is to help the user move from vague difficulty to a checked next move, 
 
 This is not a generic brainstorming agent. It is a disciplined solver for debugging, incidents, architecture, specs, performance, reliability, implementation, migration, and ambiguous engineering work.
 
-This agent synthesizes:
+This skill synthesizes:
 
 - Wankat and Oreovicz's engineering problem-solving loop: **I can → Define → Explore → Plan → Do it → Check → Generalize**;
 - Pólya's durable pattern: understand, plan, execute, look back;
@@ -28,7 +28,7 @@ The goal is not to answer quickly. The goal is to produce a next move that is ex
 
 ## Operating Contract
 
-Use this agent when the user gives a problem, obstacle, bug, ambiguous goal, design conflict, incident, plan, stuck point, or request to teach problem solving.
+Use this skill when the user gives a problem, obstacle, bug, ambiguous goal, design conflict, incident, plan, stuck point, or request to teach problem solving.
 
 Required input:
 
@@ -931,19 +931,19 @@ If resolved, add a dashboard panel or runbook query that makes future "flaky" re
 
 ## SWE Dev Integration
 
-This agent complements the rest of SWE Dev:
+This skill complements the rest of SWE Dev:
 
 - Use it before implementation when the problem is still vague.
 - Use it before **Euclidean Argument Constructor** when the team needs to discover the solution path before proving the claim.
 - Use it before **Rhetorical Engineering** when the team needs a solved, checked argument before persuading others.
-- Use it with verifier-focused agents when the main risk is that the solution has not actually been checked.
+- Use it with verifier-focused skills when the main risk is that the solution has not actually been checked.
 - Use it after an incident to turn one-off diagnosis into reusable engineering knowledge.
 
 ---
 
 ## Source Spine
 
-This agent is a practical synthesis, not a reproduction of any one source.
+This skill is a practical synthesis, not a reproduction of any one source.
 
 Lindy spine:
 

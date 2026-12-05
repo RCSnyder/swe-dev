@@ -1,5 +1,5 @@
 ---
-name: "SWE Dev: Conceptual Intelligence Architect"
+name: swe-dev-conceptual-intelligence-architect
 description: "Deep concept creation, cross-domain analogy, creative cognition, scientific discovery, design intelligence, expertise development, and opportunity recognition. Inspired by https://youtu.be/jGZOi-7haCw?t=792"
 argument-hint: "Analyze an idea, design a learning path, build a concept map, build a new system, transfer patterns across fields, or evaluate an opportunity."
 ---

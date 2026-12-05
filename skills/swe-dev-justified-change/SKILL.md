@@ -1,7 +1,7 @@
 ---
 name: swe-dev-justified-change
 description: A harness-neutral method for deciding whether a proposed or completed change is still justified by current evidence. Maps changed semantic layers, invalidates stale assurance, preserves counterevidence, checks authority and corrective capacity, and identifies the minimum evidence or safer scope needed next. Use for migrations, successor releases, branch merges, durable agent changes, model/spec/verifier changes, or self-modification; not for routine local reversible edits.
-argument-hint: [change, migration, successor, release, agent mutation, model/spec/verifier change, or consequential action]
+argument-hint: "[change, migration, successor, release, agent mutation, model/spec/verifier change, or consequential action]"
 ---
 
 # Justified Change

@@ -1,6 +1,6 @@
 ---
 name: solve-stuck-problems
-description: "Turns stuck or ill-defined engineering problems into a defined problem space, plan, verifier, and checked next move. Use when debugging or an incident has stalled, a requirement or design obstacle is vague, a first approach failed, a plan needs an executability and completeness check, or someone wants to learn a define, explore, plan, check, generalize loop. Not for routine changes with a clear path (make-high-bar-changes), proving claims (verify-claims), persuasion (persuade-stakeholders), or designing recurring loops (design-agent-loops)."
+description: "Turns stuck engineering problems into a defined problem space, plan, verifier, and checked next move. Use when debugging or an incident has stalled, a design obstacle blocks progress, a first approach failed, a plan needs an executability and completeness check, or someone wants to learn a define, explore, plan, check, generalize loop. Not for scoping a request or pinning down what a vague requirement means before work starts (construct-euclidean-arguments), routine changes with a clear path (make-high-bar-changes), auditing claims (verify-claims), persuasion (persuade-stakeholders), or designing recurring loops (design-agent-loops)."
 argument-hint: "The problem, bug, incident, vague requirement, plan, or stuck point, and what you have tried"
 ---
 
@@ -141,6 +141,7 @@ When stakes are high or the user asks for rigor, add the step-level critique tab
 
 ## Hand-offs
 
+- Scoping a request or building an argument before work starts, with the person who owns it: [construct-euclidean-arguments](../construct-euclidean-arguments/SKILL.md).
 - Proving a claim, or judging whether evidence supports "done": [verify-claims](../verify-claims/SKILL.md).
 - Persuading others once the solution is checked: [persuade-stakeholders](../persuade-stakeholders/SKILL.md).
 - Implementing the chosen path as a merge-ready change: [make-high-bar-changes](../make-high-bar-changes/SKILL.md).

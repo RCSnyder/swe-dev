@@ -34,14 +34,15 @@ Describe the task and your agent loads the matching skill. To pick one yourself,
 | [audit-critical-systems](skills/audit-critical-systems/SKILL.md) | Audits critical-system code or designs for invariants, failure semantics, abstraction legitimacy, and operability. | isolated |
 | [build-concepts-and-analogies](skills/build-concepts-and-analogies/SKILL.md) | Builds concepts, analogies, and conceptual blends, and checks whether a cross-domain transfer is structural or superficial. | inline |
 | [coach-visible-reasoning](skills/coach-visible-reasoning/SKILL.md) | Coaches students to make essay, exam, and interview reasoning visible and tested instead of ghostwriting answers. | inline |
+| [construct-euclidean-arguments](skills/construct-euclidean-arguments/SKILL.md) | Constructs problem statements and arguments in Euclid's form: terms defined, implied requests and hidden assumptions made explicit, and each conclusion proved. | inline |
 | [design-agent-loops](skills/design-agent-loops/SKILL.md) | Designs and audits recurring agent, CI/release, and autonomous-science loops as small, testable control systems. | inline |
 | [evaluate-technology-bets](skills/evaluate-technology-bets/SKILL.md) | Evaluates technology-driven opportunities and the durability of an advantage, ending in a cheap first test and kill criteria. | inline |
 | [examine-theoretical-minimums](skills/examine-theoretical-minimums/SKILL.md) | Finds the smallest foundation a field requires and examines whether a learner can regenerate, use, and defend it. | inline |
 | [make-high-bar-changes](skills/make-high-bar-changes/SKILL.md) | Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. | inline |
 | [optimize-performance](skills/optimize-performance/SKILL.md) | Estimates, measures, and improves latency, throughput, and resource cost with cost models, napkin math, and profiling. | inline |
 | [persuade-stakeholders](skills/persuade-stakeholders/SKILL.md) | Shapes engineering writing so a named audience is honestly moved to understand, decide, or act. | inline |
-| [solve-stuck-problems](skills/solve-stuck-problems/SKILL.md) | Turns stuck or ill-defined engineering problems into a defined problem space, plan, verifier, and checked next move. | inline |
-| [verify-claims](skills/verify-claims/SKILL.md) | Verifies engineering claims as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. | isolated |
+| [solve-stuck-problems](skills/solve-stuck-problems/SKILL.md) | Turns stuck engineering problems into a defined problem space, plan, verifier, and checked next move. | inline |
+| [verify-claims](skills/verify-claims/SKILL.md) | Verifies engineering claims in a fresh context as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. | isolated |
 | [write-theoretical-minimum-dossiers](skills/write-theoretical-minimum-dossiers/SKILL.md) | Researches a field and writes one source-grounded Markdown dossier of its theoretical minimum, with a mastery exam. | isolated, explicit only |
 <!-- skills:end -->
 

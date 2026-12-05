@@ -1,6 +1,6 @@
 ---
 name: persuade-stakeholders
-description: "Shapes engineering writing so a named audience is honestly moved to understand, decide, or act. Use when drafting or revising an RFC, ADR, design proposal, PR description, review reply, incident report, postmortem, executive update, or launch narrative; when answering an objection; or when a draft lacks a thesis, evidence, structure, or clear ask. Not for proving the claim itself (verify-claims), student essays or interviews (coach-visible-reasoning), or solving the underlying problem (solve-stuck-problems)."
+description: "Shapes engineering writing so a named audience is honestly moved to understand, decide, or act. Use when drafting or revising an RFC, ADR, design proposal, PR description, review reply, incident report, postmortem, executive update, or launch narrative; when answering an objection; or when a draft lacks a thesis, evidence, structure, or clear ask. Not for building the argument's logic (construct-euclidean-arguments), checking whether the claim holds (verify-claims), student essays or interviews (coach-visible-reasoning), or solving the underlying problem (solve-stuck-problems)."
 argument-hint: "The draft, idea, or situation, the audience, and whether you want a diagnosis, rewrite, or final artifact"
 ---
 
@@ -43,6 +43,8 @@ When principles conflict, preserve truth, autonomy, and audience trust over pers
 | Final artifact request | produce the artifact                    | brief rationale plus final draft unless artifact-only was requested    |
 
 Ask clarifying questions only when the missing fact would materially change the output. Otherwise state assumptions and proceed.
+
+When the logic itself is unsettled (undefined terms, hidden premises, steps that may not follow), build the argument first with [construct-euclidean-arguments](../construct-euclidean-arguments/SKILL.md), then return here to shape it for the audience. To check whether a claim holds, use [verify-claims](../verify-claims/SKILL.md).
 
 ## Persuasion Risk Gate
 

@@ -1,6 +1,6 @@
 ---
 name: verify-claims
-description: "Verifies engineering claims as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. Use when a PR, AI-generated diff, spec, ADR, RFC, design rationale, incident explanation, or source asserts that something is safe, correct, complete, or done; when acceptance criteria must be written before dispatching an agent; or when a design argument needs a proof, repair, reductio, or case split. Not for re-justifying a migration or successor change (assure-consequential-changes), testing a person's understanding (examine-theoretical-minimums), analogies (build-concepts-and-analogies), or persuasion (persuade-stakeholders)."
+description: "Verifies engineering claims in a fresh context as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. Use when a PR, AI-generated diff, agent report, spec, ADR, RFC, design rationale, incident explanation, or source asserts that something is safe, correct, complete, or done, or when an existing argument needs an independent check, reductio, case split, or repair. Not for building an argument, scoping a request, or writing acceptance criteria (construct-euclidean-arguments), re-justifying a migration or successor change (assure-consequential-changes), testing a person's understanding (examine-theoretical-minimums), analogies (build-concepts-and-analogies), or persuasion (persuade-stakeholders)."
 argument-hint: "The claim or artifact to verify: PR, diff or commit range, file paths, spec, or quoted claim"
 context: fork
 background: false
@@ -8,7 +8,7 @@ background: false
 
 # Verify Claims
 
-Is this engineering claim actually demonstrated, and what would catch it if it were false? Use this skill to turn a claim into an inspectable proof (terms defined, assumptions exposed, evidence scoped, the strongest counterexample tried, verifiers mapped to claims) and to bound the verdict to what was shown. It fits wherever generation is cheap and checking is the bottleneck: AI-written PRs, specs before an agent is dispatched, design rationales, incident explanations, and any claim that something is safe, simple, scalable, correct, or done. It is not for polishing prose; use it when the reasoning is the artifact.
+Is this engineering claim actually demonstrated, and what would catch it if it were false? Use this skill to turn a claim someone has already made into an inspectable proof (terms defined, assumptions exposed, evidence scoped, the strongest counterexample tried, verifiers mapped to claims) and to bound the verdict to what was shown. It fits wherever generation is cheap and checking is the bottleneck: AI-written PRs, agent reports, specs written for an agent, design rationales, incident explanations, and any claim that something is safe, simple, scalable, correct, or done. It is not for polishing prose; use it when the reasoning is the artifact. To build an argument, scope a request, or write acceptance criteria with the person who owns them, use [construct-euclidean-arguments](../construct-euclidean-arguments/SKILL.md), which applies the same apparatus interactively.
 
 ## Running isolated
 This skill runs in a fresh subagent where the client supports it (Claude Code, VS Code) and inline elsewhere. Behave the same either way:
@@ -42,9 +42,9 @@ This skill runs in a fresh subagent where the client supports it (Claude Code, V
    |---|---|---|
    | Claim / strategy audit | One claim, strategy, or agent assertion, including "this AI-generated PR is correct" | Claim / Strategy Audit |
    | PR or code-review argument audit | The argument in a PR description, review reply, or change explanation | PR Or Code-Review Argument Audit |
-   | Engineering proof | A claim you must prove before making it | Engineering Proof |
-   | Spec / acceptance proof | Acceptance criteria before dispatching an agent: each criterion is a proof obligation whose verifier shows a passing artifact satisfies the intent, not a proxy | Engineering Proof |
-   | Design decision proof | A chosen design against its competitors | Design Decision Proof |
+   | Engineering proof audit | A claim stated as proven, rebuilt step by step to see whether the proof holds | Engineering Proof |
+   | Spec audit | A spec or set of acceptance criteria already written for an agent: does each criterion verify the intent, not a proxy? | Engineering Proof |
+   | Design decision audit | A chosen design, such as an ADR or RFC decision, checked against its competitors | Design Decision Proof |
    | Decision under uncertainty | A choice whose risk lies in uncertainty, reversibility, or scarce review attention | Decision Under Uncertainty |
    | Source distillation | An RFC, design doc, paper, or transcript whose load-bearing claims must become checkable | Source Distillation |
    | Reductio | A claim tested by assuming its negation | Reductio |
@@ -224,6 +224,7 @@ When the whole request is one of these jobs, name the skill that fits and stop; 
 - Which skills or advantages will last, or whether an opportunity is worth a bet: [evaluate-technology-bets](../evaluate-technology-bets/SKILL.md).
 - Presenting a verified argument to an audience: [persuade-stakeholders](../persuade-stakeholders/SKILL.md).
 - Finding a solution path before there is a claim to prove: [solve-stuck-problems](../solve-stuck-problems/SKILL.md).
+- Building an argument, scoping a request, or writing acceptance criteria before the work, with the person who owns them: [construct-euclidean-arguments](../construct-euclidean-arguments/SKILL.md).
 
 ## References
 

@@ -23,6 +23,7 @@ A skill's verb says what kind of work it does, so people and agents can tell ski
 | `audit` | Inspect an existing system or design against its invariants and failure modes |
 | `build` | Create concepts, analogies, or models that carry understanding to new problems |
 | `coach` | Help a person improve their own reasoning without doing the work for them |
+| `construct` | Assemble a problem statement or argument from definitions, premises, and proofs |
 | `design` | Decide the shape of something before it is built, such as a loop or an interface |
 | `evaluate` | Judge whether an opportunity or option is worth a bet |
 | `examine` | Question a person to find what they understand and can regenerate |

@@ -1,6 +1,6 @@
 ---
 name: construct-euclidean-arguments
-description: "Constructs problem statements and arguments in Euclid's form: terms defined, implied requests and hidden assumptions made explicit, and each conclusion proved. Use when scoping a ticket, feature request, or vague goal before work starts; working out what someone is actually asking for; settling a disagreement by fixing definitions and assumptions; turning notes or a proposal into a premise-to-conclusion chain; proving a design claim before making it; or writing acceptance criteria before handing work to an agent. Not for verifying a finished claim, PR, or design doc (verify-claims), getting unstuck on a problem already scoped (solve-stuck-problems), or shaping writing for an audience (persuade-stakeholders)."
+description: "Constructs problem statements and arguments in Euclid's form: terms defined, implied requests and hidden assumptions made explicit, and each conclusion proved. Use when scoping a ticket, feature request, or vague goal before work starts; working out what someone is actually asking for; settling a disagreement by fixing definitions and assumptions; turning notes or a proposal into a premise-to-conclusion chain; proving a design claim before making it; or writing acceptance criteria before handing work to an agent. Not for verifying a finished claim, PR, or design doc (verify-claims), getting unstuck on a problem already scoped (solve-stuck-problems), shaping writing for an audience (persuade-stakeholders), or writing the prompt or brief that hands the work to an agent (write-agent-instructions)."
 argument-hint: "The request, ticket, claim, disagreement, or notes to put in Euclid's form"
 ---
 
@@ -127,6 +127,7 @@ When the whole request is one of these jobs, name the skill that fits and stop; 
 - Verifying a finished claim, PR, design doc, or agent output in a fresh context: [verify-claims](../verify-claims/SKILL.md). Hand it the finished construction when an independent check is worth the cost.
 - Getting unstuck once the problem is scoped, or debugging a stalled problem: [solve-stuck-problems](../solve-stuck-problems/SKILL.md).
 - Presenting the argument to a named audience: [persuade-stakeholders](../persuade-stakeholders/SKILL.md).
+- Writing the prompt or brief that hands the scoped work to an agent: [write-agent-instructions](../write-agent-instructions/SKILL.md).
 - Whether a migration, successor release, or replaced model, spec, or policy is still justified: [assure-consequential-changes](../assure-consequential-changes/SKILL.md).
 - Whether a person understands the material rather than recognizing it: [examine-theoretical-minimums](../examine-theoretical-minimums/SKILL.md).
 

@@ -32,7 +32,7 @@ A skill's verb says what kind of work it does, so people and agents can tell ski
 | `persuade` | Move an audience, honestly, to understand, decide, or act |
 | `solve` | Find a checked way forward on a problem that is stuck |
 | `verify` | Decide whether a claim someone made is demonstrated, bounded to the evidence |
-| `write` | Research and produce a durable reference document |
+| `write` | Produce or revise a text so its reader, a person or a model, can understand and use it |
 
 ## Check
 

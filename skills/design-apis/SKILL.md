@@ -1,6 +1,6 @@
 ---
 name: design-apis
-description: "Designs, reviews, and evolves APIs and other interfaces as long-lived contracts, starting from consumer jobs, invariants, and failure modes. Use when designing or reviewing an HTTP, RPC, GraphQL, event, webhook, streaming, CLI, SDK, library, ABI or FFI, data, ML inference, or MCP and agent-tool interface; when an interface change raises source, binary, wire, or behavioral compatibility questions; when naming operations or choosing between interface styles; or when an integration failure traces to an unclear contract. Not for auditing how an implementation handles retries, concurrency, or failures (audit-critical-systems), deciding whether a specific migration or release may proceed (assure-consequential-changes), making a code change to a high bar (make-high-bar-changes), designing an agent's control loop (design-agent-loops), or questions about calling an existing API."
+description: "Designs, reviews, and evolves APIs and other interfaces as long-lived contracts, starting from consumer jobs, invariants, and failure modes. Use when designing or reviewing an HTTP, RPC, GraphQL, event, webhook, streaming, CLI, SDK, library, ABI or FFI, data, ML inference, or MCP and agent-tool interface; when an interface change raises source, binary, wire, or behavioral compatibility questions; when naming operations or choosing between interface styles; or when an integration failure traces to an unclear contract. Not for auditing how an implementation handles retries, concurrency, or failures (audit-critical-systems), deciding whether a specific migration or release may proceed (assure-consequential-changes), making a code change to a high bar (make-high-bar-changes), designing an agent's control loop (design-agent-loops), writing an agent's prompts or skills (write-agent-instructions), or questions about calling an existing API."
 argument-hint: "The interface, design doc, schema, PR, or consumer problem to design or review, and its stage"
 ---
 
@@ -99,6 +99,7 @@ When the whole request is one of these jobs, name the skill that fits and stop; 
 - Whether a specific migration, cutover, or release may proceed on current evidence: [assure-consequential-changes](../assure-consequential-changes/SKILL.md).
 - Making the change in a long-lived codebase to a reviewer-ready bar: [make-high-bar-changes](../make-high-bar-changes/SKILL.md).
 - An agent's control loop, gates, budgets, and effect authority: [design-agent-loops](../design-agent-loops/SKILL.md).
+- The prompts, skills, and other instructions an agent reads, as opposed to the tools it calls: [write-agent-instructions](../write-agent-instructions/SKILL.md).
 - Latency, throughput, and capacity work: [optimize-performance](../optimize-performance/SKILL.md).
 - Pinning down a vague requirement before design starts: [construct-euclidean-arguments](../construct-euclidean-arguments/SKILL.md).
 - Arguing an interface decision to reviewers: [persuade-stakeholders](../persuade-stakeholders/SKILL.md).

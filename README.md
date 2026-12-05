@@ -44,6 +44,8 @@ Describe the task and your agent loads the matching skill. To pick one yourself,
 | [persuade-stakeholders](skills/persuade-stakeholders/SKILL.md) | Shapes engineering writing so a named audience is honestly moved to understand, decide, or act. | inline |
 | [solve-stuck-problems](skills/solve-stuck-problems/SKILL.md) | Turns stuck engineering problems into a defined problem space, plan, verifier, and checked next move. | inline |
 | [verify-claims](skills/verify-claims/SKILL.md) | Verifies engineering claims in a fresh context as bounded proofs and returns a verdict with the evidence and verifiers each claim lacks. | isolated |
+| [write-agent-instructions](skills/write-agent-instructions/SKILL.md) | Writes and revises instructions whose reader is a model, from prompts and skills to AGENTS.md files and subagent briefs, and tests each change on real cases. | inline |
+| [write-clear-prose](skills/write-clear-prose/SKILL.md) | Writes and edits prose so its intended reader can find, understand, trust, and use it with the least effort, without changing its meaning. | inline |
 | [write-theoretical-minimum-dossiers](skills/write-theoretical-minimum-dossiers/SKILL.md) | Researches a field and writes one source-grounded Markdown dossier of its theoretical minimum, with a mastery exam. | isolated, explicit only |
 <!-- skills:end -->
 

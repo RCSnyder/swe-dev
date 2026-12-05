@@ -5,13 +5,13 @@
     "name": "R. Cooper Snyder"
   },
   "metadata": {
-    "version": "1.5.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "swe-dev",
       "description": "Engineering judgment for AI coding agents: composable skills for rigorous design, review, verification, and reasoning.",
-      "version": "1.5.0",
+      "version": "2.0.0",
       "source": "./"
     }
   ]

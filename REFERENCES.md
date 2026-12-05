@@ -67,6 +67,15 @@ How people find a name:
 - [Landauer et al., Natural command names and initial learning (1983)](https://doi.org/10.1145/358150.358157): natural names made little difference, but giving operations that need different syntax different names greatly reduced difficulty.
 - [Grudin and Barnard, The Cognitive Demands of Learning and Representing Command Names for Text Editing (1984)](https://doi.org/10.1177/001872088402600404): specific command names were clearly best and unrelated letter strings worst, with abbreviations and the other sets in between.
 
+## Skill text
+
+A skill is a program written in natural language: rewording it changes what the model does, and more of it is not better. These sources carry the repository rule; the evidence behind each writing practice is in [write-agent-instructions](skills/write-agent-instructions/references/evidence.md).
+
+- [Sclar et al., Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design (arXiv 2310.11324)](https://arxiv.org/abs/2310.11324) and [Seleznyov et al., When Punctuation Matters (arXiv 2508.11383)](https://arxiv.org/abs/2508.11383): formatting alone moved accuracy by up to 76 points on a small model, and by 8 to 10 points on single tasks for GPT-4.1 and DeepSeek-V3.
+- [SkillsBench (arXiv 2602.12670)](https://arxiv.org/abs/2602.12670): compact skills gained 19 to 21.5 points, comprehensive ones 0.7, and skills that models wrote for themselves scored below having no skills.
+- [Gloaguen et al., Evaluating AGENTS.md (arXiv 2602.11988)](https://arxiv.org/abs/2602.11988): repository context files did not generally improve task success, and they raised inference cost by over 20%.
+- [Jeune et al., Phare (arXiv 2505.11365)](https://arxiv.org/abs/2505.11365): instructions to answer briefly weakened resistance to misinformation in 11 of 17 models, so a style rule must never cost a caveat or a correction.
+
 ## Isolated review
 
 - [Claude Code skills](https://code.claude.com/docs/en/skills): `context: fork`, `argument-hint`, and `disable-model-invocation`.

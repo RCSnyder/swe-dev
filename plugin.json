@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "swe-dev",
-  "version": "1.5.0",
+  "version": "2.0.0",
   "description": "Engineering judgment for AI coding agents: composable skills for rigorous design, review, verification, and reasoning.",
   "author": {
     "name": "R. Cooper Snyder"
@@ -9,5 +9,11 @@
   "homepage": "https://github.com/RCSnyder/swe-dev",
   "repository": "https://github.com/RCSnyder/swe-dev",
   "license": "MIT",
-  "keywords": ["skills", "engineering", "code-review", "verification", "reasoning"]
+  "keywords": [
+    "skills",
+    "engineering",
+    "code-review",
+    "verification",
+    "reasoning"
+  ]
 }

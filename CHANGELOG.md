@@ -1,5 +1,32 @@
 # Changelog
 
+## [2.0.0](https://github.com/RCSnyder/swe-dev/compare/v1.5.0...v2.0.0) (2026-12-05)
+
+
+### ⚠ BREAKING CHANGES
+
+* consolidate skills into single-job verb-object names and fork reviewer skills
+* ship all agents as portable skills for Claude Code, Codex, and VS Code
+
+### Features
+
+* **swe-dev:** add construct-euclidean-arguments skill ([6c0c7e1](https://github.com/RCSnyder/swe-dev/commit/6c0c7e15c1f8c0a74b690d4cce208474cfd11407))
+* **swe-dev:** add design-apis skill for designing and reviewing interfaces ([bb8930a](https://github.com/RCSnyder/swe-dev/commit/bb8930a14b9cd3bd5ae9dd5f845ab21dc66c58bb))
+* **swe-dev:** add perf aware skill ([6fb5c2c](https://github.com/RCSnyder/swe-dev/commit/6fb5c2cf2b532c44e03a2b6894f966b183b39339))
+* **swe-dev:** add perf aware skill ([1896b99](https://github.com/RCSnyder/swe-dev/commit/1896b990e41d0de0013c9002fd2782f0aea8d5da))
+* **swe-dev:** add write-clear-prose and write-agent-instructions skills ([23956d3](https://github.com/RCSnyder/swe-dev/commit/23956d3f40d38611310aa1758c7124aedca03d53))
+
+
+### Bug Fixes
+
+* **swe-dev:** name the boundary between verify-claims and audit-critical-systems ([22c0372](https://github.com/RCSnyder/swe-dev/commit/22c037242b8974cf92162a0c591f6359b1d25441))
+
+
+### Code Refactoring
+
+* consolidate skills into single-job verb-object names and fork reviewer skills ([0d3a53e](https://github.com/RCSnyder/swe-dev/commit/0d3a53e5b92dbf02fcc4758af3df565327d03ede))
+* ship all agents as portable skills for Claude Code, Codex, and VS Code ([785ac40](https://github.com/RCSnyder/swe-dev/commit/785ac402d672a3662592dde5f0746ab24b2b7d65))
+
 ## [1.5.0](https://github.com/RCSnyder/swe-dev/compare/v1.4.0...v1.5.0) (2026-08-16)
 
 

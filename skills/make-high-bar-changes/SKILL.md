@@ -1,6 +1,6 @@
 ---
 name: make-high-bar-changes
-description: "Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. Use when the user wants a merge-ready fix, feature, or refactor in a shared or long-lived codebase (library, framework, service, public API), asks for a high-bar or reviewer-ready change, or must keep backward compatibility. Not for quick scripts, prototypes, or one-line edits, designing an API or other interface contract (design-apis), performance work (optimize-performance), system audits (audit-critical-systems), stuck or vague problems (solve-stuck-problems), or consequential migrations (assure-consequential-changes)."
+description: "Makes production-grade code changes at the right layer: minimal, tested, compatible, and honestly reported. Use when the user wants a merge-ready fix, feature, or refactor in a shared or long-lived codebase (library, framework, service, public API), asks for a high-bar or reviewer-ready change, or must keep backward compatibility. Not for quick scripts, prototypes, or one-line edits, designing an API or other interface contract (design-apis), performance work (optimize-performance), system audits (audit-critical-systems), deciding what to cut or whether to rebuild a grown system (audit-accreted-systems), stuck or vague problems (solve-stuck-problems), or consequential migrations (assure-consequential-changes)."
 argument-hint: "The change to make (bug, feature, or refactor) and any constraints"
 ---
 

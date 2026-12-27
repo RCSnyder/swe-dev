@@ -31,6 +31,7 @@ Describe the task and your agent loads the matching skill. To pick one yourself,
 | Skill | What it does | Runs |
 |---|---|---|
 | [assure-consequential-changes](skills/assure-consequential-changes/SKILL.md) | Decides whether a consequential change is still justified by current evidence, authority, and recoverability. | isolated |
+| [audit-accreted-systems](skills/audit-accreted-systems/SKILL.md) | Audits whether a system was engineered or accreted, then picks the move that makes its next changes cheaper: keep, subtract, rebuild behind a seam, or contain. | isolated |
 | [audit-critical-systems](skills/audit-critical-systems/SKILL.md) | Audits critical-system code or designs for invariants, failure semantics, abstraction legitimacy, and operability. | isolated |
 | [build-concepts-and-analogies](skills/build-concepts-and-analogies/SKILL.md) | Builds concepts, analogies, and conceptual blends, and checks whether a cross-domain transfer is structural or superficial. | inline |
 | [coach-visible-reasoning](skills/coach-visible-reasoning/SKILL.md) | Coaches students to make essay, exam, and interview reasoning visible and tested instead of ghostwriting answers. | inline |

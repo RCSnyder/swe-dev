@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.0](https://github.com/RCSnyder/swe-dev/compare/v2.0.0...v2.1.0) (2026-12-27)
+
+
+### Features
+
+* **swe-dev:** add audit-accreted-systems ([d8c3235](https://github.com/RCSnyder/swe-dev/commit/d8c3235b7c0285a099d56bc3a45b8450d3d30e1d))
+* **swe-dev:** add audit-accreted-systems ([3eafea2](https://github.com/RCSnyder/swe-dev/commit/3eafea22ba4bfecedc79924e57a8ee42188a7022))
+
 ## [2.0.0](https://github.com/RCSnyder/swe-dev/compare/v1.5.0...v2.0.0) (2026-12-05)
 
 
